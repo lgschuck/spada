@@ -1,6 +1,6 @@
 Package: spada
 Title: A 'shiny' Package for Data Analysis
-Version: 0.1.9
+Version: 0.1.10
 Authors@R: 
     person("Luís Gustavo", "Schuck", email="luisgustavoschuck@yahoo.com.br",  
     role = c("aut", "cre"))
@@ -27,6 +27,7 @@ Imports:
   haven (>= 2.5.5),
   htmltools (>= 0.5.9),
   mirai (>= 2.5.3),
+  nanoparquet (>= 0.5.2),
   qs2 (>= 0.1.7),
   rlang (>= 1.1.7),
   shiny (>= 1.12.1),
@@ -43,4 +44,4 @@ Suggests:
     tidyselect
 VignetteBuilder: knitr
 Config/testthat/edition: 3
-Config/roxygen2/version: 8.0.0
+Config/roxygen2/version: 8.1.2

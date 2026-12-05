@@ -7,7 +7,7 @@ export_file_ui <- function(id) {
         fluidRow(
           column(3, textInput(ns('file_name'), 'File name', value = 'dataset')),
           column(3, radioButtons(ns('radio_format'), 'File format',
-                                 c('csv', 'qs2', 'RDS', 'sav', 'xlsx'), inline = T))
+                                 c('csv', 'parquet', 'qs2', 'RDS', 'sav', 'xlsx'), inline = T))
         ),
         conditionalPanel(
           condition = "input.radio_format == 'csv'", ns = ns,
@@ -74,6 +74,7 @@ export_file_server <- function(id) {
           switch(
             input$radio_format,
             'csv' = '.csv',
+            'parquet' = '.parquet',
             'qs2' = '.qs2',
             'RDS' = '.RDS',
             'RDS Compressed' = '.RDS',
@@ -95,6 +96,8 @@ export_file_server <- function(id) {
                  na = input$txt_na,
                  scipen = as.integer(input$radio_scientific)
           )
+        } else if (input$radio_format == 'parquet'){
+          write_parquet(dt, file)
         } else if (input$radio_format == 'qs2'){
           qs_save(dt, file)
         } else if (input$radio_format == 'RDS'){

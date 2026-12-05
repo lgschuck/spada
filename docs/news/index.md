@@ -6,6 +6,18 @@
 
 [0.2.0 Version Milestone](https://github.com/lgschuck/spada/milestone/2)
 
+## Spada 0.1.10
+
+#### Improvements
+
+1 - **Export parquet**: new .parquet format in explort_file_module (new
+dependencie nanoparquet)
+
+#### Bug fixes
+
+1 - Test failure with haven 2.6.0: haven_meta attribute
+([\#85](https://github.com/lgschuck/spada/issues/85))
+
 ## Spada 0.1.9
 
 CRAN release: 2026-10-26

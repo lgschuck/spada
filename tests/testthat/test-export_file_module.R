@@ -67,6 +67,27 @@ test_that('Test export sav - test name', {
   })
 })
 
+
+# test export parquet ---------------------------------------------------------
+test_that('Test export parquet - test name', {
+
+  testServer(export_file_server, {
+
+    session$userData$dt <- reactiveValues(
+      dt = list('iris' = iris),
+      act_name = 'iris'
+    )
+
+    session$setInputs(
+      file_name = 'iris_export',
+      radio_format = 'parquet'
+    )
+
+    expect_equal(output$down_handler |> basename(), 'iris_export.parquet')
+
+  })
+})
+
 # test export qs2 -------------------------------------------------------------
 test_that('Test export qs2 - test name', {
 
@@ -79,8 +100,7 @@ test_that('Test export qs2 - test name', {
 
     session$setInputs(
       file_name = 'iris_export',
-      radio_format = 'qs2',
-      radio_sav_compress = 'none'
+      radio_format = 'qs2'
     )
 
     expect_equal(output$down_handler |> basename(), 'iris_export.qs2')
@@ -99,8 +119,7 @@ test_that('Test export xlsx - test name', {
 
     session$setInputs(
       file_name = 'iris_export',
-      radio_format = 'xlsx',
-      radio_sav_compress = 'none'
+      radio_format = 'xlsx'
     )
 
     expect_equal(output$down_handler |> basename(), 'iris_export.xlsx')
@@ -119,8 +138,7 @@ test_that('Test export xlsx - test limit', {
 
     session$setInputs(
       file_name = 'df_export',
-      radio_format = 'xlsx',
-      radio_sav_compress = 'none'
+      radio_format = 'xlsx'
     )
 
     expect_equal(output$down_handler |> basename(), 'df_export.xlsx')
