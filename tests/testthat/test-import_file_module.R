@@ -23,6 +23,54 @@ test_that('Test import RDS', {
   })
 })
 
+# test import parquet ---------------------------------------------------------
+test_that('Test import parquet', {
+  testServer(import_file_server, {
+
+    tmp <- tempfile(fileext = ".parquet")
+    write_parquet(iris, tmp)
+
+    session$userData$dt_names <- reactive('mtcars')
+    session$userData$dt$dt[['mtcars']] <- mtcars
+    session$userData$data_changed <- reactiveVal(0)
+    session$setInputs(
+      dataset_name = 'df_test',
+      radio_file_ext = 'parquet',
+      file = list(datapath = tmp)
+    )
+
+    session$setInputs(btn_import = 1)
+
+    expect_null(data$data)
+    expect_equal(session$userData$dt$dt[['df_test']], iris |> as.data.table())
+  })
+})
+
+
+# test import qs2 -------------------------------------------------------------
+test_that('Test import qs2', {
+  testServer(import_file_server, {
+
+    tmp <- tempfile(fileext = ".qs2")
+    print(tmp)
+    qs_save(iris, tmp)
+
+    session$userData$dt_names <- reactive('mtcars')
+    session$userData$dt$dt[['mtcars']] <- mtcars
+    session$userData$data_changed <- reactiveVal(0)
+    session$setInputs(
+      dataset_name = 'df_test',
+      radio_file_ext = 'qs2',
+      file = list(datapath = tmp)
+    )
+
+    session$setInputs(btn_import = 1)
+
+    expect_null(data$data)
+    expect_equal(session$userData$dt$dt[['df_test']], iris |> as.data.table())
+  })
+})
+
 # test import sav -------------------------------------------------------------
 test_that('Test import Sav - all lines', {
   testServer(import_file_server, {

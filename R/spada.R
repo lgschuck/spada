@@ -57,7 +57,7 @@
 #'
 #' @importFrom mirai daemons mirai
 #'
-#' @importFrom nanoparquet write_parquet
+#' @importFrom nanoparquet read_parquet write_parquet
 #'
 #' @importFrom qs2 qs_read qs_save
 #'

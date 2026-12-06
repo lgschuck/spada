@@ -14,7 +14,7 @@ editor_options:
 
 ### Improvements
 
-1 - **Export parquet**: new .parquet format in explort_file_module (new dependencie nanoparquet)
+1 - **Export and import parquet**: new .parquet format in explort and import file modules (new dependencie nanoparquet)
 
 ### Bug fixes
 

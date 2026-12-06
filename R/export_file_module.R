@@ -6,7 +6,7 @@ export_file_ui <- function(id) {
       card(
         fluidRow(
           column(3, textInput(ns('file_name'), 'File name', value = 'dataset')),
-          column(3, radioButtons(ns('radio_format'), 'File format',
+          column(9, radioButtons(ns('radio_format'), 'File format',
                                  c('csv', 'parquet', 'qs2', 'RDS', 'sav', 'xlsx'), inline = T))
         ),
         conditionalPanel(
