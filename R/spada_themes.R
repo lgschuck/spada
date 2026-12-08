@@ -237,11 +237,14 @@ spada_bs_theme <- function(theme) {
       }
 
       .navbar-nav .nav-link {
+        color: #FFFFFF !important;
+        opacity: 1 !important;
+
         transition: background-color 0.2s ease;
-        border-radius: 0.6rem;
+        border-radius: 0.4rem;
         margin: 1px;
-        padding-left: 12px !important;
-        padding-right: 12px !important;
+        padding-left: 16px !important;
+        padding-right: 16px !important;
       }
 
       .navbar-nav .nav-link:hover {
@@ -250,7 +253,7 @@ spada_bs_theme <- function(theme) {
       }
 
       .navbar-nav .nav-link.active {
-        background-color: rgba(255, 255, 255, 0.18);
+        background-color: rgba(22, 139, 197, 0.85);
         color: white !important;
       }
 
@@ -309,6 +312,76 @@ spada_bs_theme <- function(theme) {
         color: white;
         overflow-wrap: anywhere;
         word-break: break-word;
+      }
+
+      .spada-value-box {
+        --spada-accent: #0876B9;
+        height: 100%;
+      }
+
+      .spada-value-box .bslib-value-box {
+        height: 100%;
+        min-height: 150px;
+
+        background: #FFFFFF !important;
+        color: var(--spada-text) !important;
+
+        border: 1px solid #E5EAF0;
+
+        border-left: 7px solid var(--spada-accent);
+        /*border-bottom: 7px solid var(--spada-accent);*/
+
+        border-radius: 5px;
+
+        box-shadow: 0 2px 8px rgba(20,50,80,0.06);
+
+        overflow: hidden;
+        transition: box-shadow 0.2s ease,
+                    transform 0.2s ease;
+      }
+
+      .spada-value-box .bslib-value-box:hover {
+        box-shadow: 0 5px 15px rgba(20,50,80,0.10);
+        transform: translateY(-2px);
+      }
+
+      /* Icon */
+
+      .spada-value-box .value-box-showcase {
+        background: #EAF4FC;
+        color: var(--spada-accent);
+        border-radius: 5px;
+        padding: 14px;
+      }
+
+      /* Title */
+      .spada-value-box .value-box-title {
+        color: #64748B !important;
+        font-size: 1.5rem;
+        font-weight: 500;
+      }
+
+      /* Value */
+      .spada-value-box .value-box-value {
+        color: #123653 !important;
+        font-size: 2.7rem;
+        font-weight: 700;
+        letter-spacing: -0.5px;
+      }
+
+      /* Description */
+      .spada-value-box .spada-value-description {
+        color: #64748B;
+        font-size: 1rem;
+      }
+
+      /* Remove colored backgrounds */
+      .spada-value-box .bslib-value-box .bg-primary,
+      .spada-value-box .bslib-value-box .bg-success,
+      .spada-value-box .bslib-value-box .bg-info,
+      .spada-value-box .bslib-value-box .bg-warning,
+      .spada-value-box .bslib-value-box .bg-danger {
+        background: transparent !important;
       }
     "
     )

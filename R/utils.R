@@ -1042,6 +1042,22 @@ bmsg <- function(TEXT, DURATION = 2.3){
   )
 }
 
+spada_value_box <- function(title, value, icon, accent = "#0876B9", ...){
+
+  div(
+    class = "spada-value-box",
+    style = paste0("--spada-accent: ", accent, ";"),
+
+    value_box(
+      title = title,
+      value = value,
+      showcase = bsicons::bs_icon(icon),
+      theme = "light",
+      ...
+    )
+  )
+}
+
 # try convert -----------------------------------------------------------------
 try_convert <- function(x, fun){
   tryCatch(fun(x),

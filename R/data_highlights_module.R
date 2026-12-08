@@ -5,90 +5,109 @@ data_highlights_ui <- function(id) {
 
   card_body(
     layout_column_wrap(
-      value_box(
+      spada_value_box(
         title = 'Numeric Vars',
         value = textOutput(ns('var_num_vars')),
-        showcase = bs_icon('123'),
-        theme = 'bg-gradient-yellow-orange'
+        icon = "123",
+        accent = "#E6A21A"
       ),
-      value_box(
+      spada_value_box(
         title = 'Character Vars',
         value = textOutput(ns('var_char_vars')),
-        showcase = bs_icon('alphabet'),
-        theme = 'bg-gradient-blue-indigo'
+        icon = "alphabet",
+        accent = "#0876B9"
       ),
-      value_box(
+      spada_value_box(
         title = 'Factor Vars',
         value = textOutput(ns('var_factor_vars')),
-        showcase = bs_icon('diagram-3'),
-        theme = 'bg-gradient-green-blue'
+        icon = "diagram-3",
+        accent = "#389651"
       ),
-      value_box(
+      spada_value_box(
         title = 'Date Vars',
         value = textOutput(ns('var_date_vars')),
-        showcase = bs_icon('calendar3'),
-        theme = 'bg-gradient-purple-indigo'
+        icon = "calendar3",
+        accent = "#4338CA"
       )
     ),
     layout_column_wrap(
-      value_box(
+      spada_value_box(
         title = 'Rows',
         value = textOutput(ns('n_rows')),
-        showcase = bs_icon('list'),
-        theme = 'bg-gradient-blue-purple'
+        icon = "list",
+        accent = "#0876B9"
       ),
-      value_box(
+      spada_value_box(
         title = 'Columns',
         value = textOutput(ns('n_cols')),
-        showcase = bs_icon('grid-3x3-gap-fill'),
-        theme = 'bg-gradient-indigo-green'
+        icon = "grid-3x3-gap-fill",
+        accent = "#5145CD"
       ),
-      value_box(
+      spada_value_box(
         title = 'Most valid values',
         value = textOutput(ns('var_most_valid')),
-        showcase = bs_icon('list-check'),
-        theme = 'bg-gradient-indigo-yellow',
-        p('Number of valid:', textOutput(ns('var_most_valid_n_valid'), inline = T))
+        icon = "list-check",
+        accent = "#0876B9",
+        p(class = "spada-value-description",
+          'Number of valid:', textOutput(ns('var_most_valid_n_valid'), inline = T)
+          )
       ) |> tooltip('Showing 1, there may be ties', placement = 'top'),
-      value_box(
+
+      spada_value_box(
         title = "Most NA's",
         value = textOutput(ns('var_most_nas')),
-        showcase = bs_icon('database-x'),
-        theme = 'bg-gradient-red-indigo',
-        p("Number of NA's:", textOutput(ns('var_most_nas_n'), inline = T), ' rows')
-      ) |> tooltip('Showing 1, there may be ties', placement = 'top'),
+        icon = "database-x",
+        accent = "#DC3545",
+        p(class = "spada-value-description",
+          "Number of NA's:", textOutput(ns('var_most_nas_n'), inline = T), ' rows'
+        )
+      ) |> tooltip('Showing 1, there may be ties', placement = 'top')
     ),
     layout_column_wrap(
-      value_box(
-        title = 'Max value',
-        value = textOutput(ns('var_max_value'), inline = T),
-        showcase = bs_icon('graph-up-arrow', placement = 'top'),
-        theme = 'bg-gradient-blue-green',
-        p('Max value:', textOutput(ns('max_value'), inline = T))
-      ) |> tooltip('Showing 1, there may be ties', placement = 'top'),
-      value_box(
-        title = 'Min value',
-        value = textOutput(ns('var_min_value')),
-        showcase = bs_icon('graph-down-arrow'),
-        theme = 'bg-gradient-pink-indigo',
-        p('Min value:', textOutput(ns('min_value'), inline = T))
-      ) |> tooltip('Showing 1, there may be ties', placement = 'top'),
-      value_box(
-        title = 'Most zeros',
-        value = textOutput(ns('var_most_zeros')),
-        showcase = bs_icon('0-circle'),
-        theme = 'bg-gradient-orange-indigo',
-        p('Number of zeros:', textOutput(ns('var_most_zeros_n_zeros'), inline = T))
-      ) |> tooltip('Showing 1, there may be ties', placement = 'top'),
-      value_box(
-        title = 'Size',
-        value = p(textOutput(ns('act_dt_size'), inline = T), 'MB'),
-        showcase = bs_icon('sd-card'),
-        theme = 'bg-gradient-teal-indigo'
+      spada_value_box(
+        title = "Max value",
+        value = textOutput(ns("var_max_value"), inline = TRUE),
+        icon = "graph-up-arrow",
+        accent = "#0876B9",
+        p(
+          class = "spada-value-description",
+          "Max value: ",
+          textOutput(ns("max_value"), inline = TRUE)
+        )
+      ) |> tooltip("Showing 1, there may be ties", placement = "top"),
+
+      spada_value_box(
+        title = "Min value",
+        value = textOutput(ns("var_min_value")),
+        icon = "graph-down-arrow",
+        accent = "#9063D8",
+        p(
+          class = "spada-value-description",
+          "Min value: ",
+          textOutput(ns("min_value"), inline = TRUE)
+        )
+      ) |> tooltip("Showing 1, there may be ties", placement = "top"),
+
+      spada_value_box(
+        title = "Most zeros",
+        value = textOutput(ns("var_most_zeros")),
+        icon = "0-circle",
+        accent = "#FF8C42",
+        p(
+          class = "spada-value-description",
+          "Number of zeros: ",
+          textOutput(ns("var_most_zeros_n_zeros"), inline = TRUE)
+        )
+      ) |> tooltip("Showing 1, there may be ties", placement = "top"),
+
+      spada_value_box(
+        title = "Size",
+        value = p(textOutput(ns("act_dt_size"), inline = TRUE), " MB"),
+        icon = "sd-card",
+        accent = "#159B78"
       )
     )
   )
-
 }
 
 # server ----------------------------------------------------------------------

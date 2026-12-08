@@ -16,6 +16,10 @@ editor_options:
 
 1 - **Export and import parquet**: new .parquet format in explort and import file modules (new dependencie nanoparquet)
 
+#### Visuals 
+
+1 - New **spada_value_box** function
+
 ### Bug fixes
 
 1 - Test failure with haven 2.6.0: haven_meta attribute ([#85](https://github.com/lgschuck/spada/issues/85))

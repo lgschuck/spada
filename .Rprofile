@@ -14,6 +14,8 @@ if(interactive()){
     .libPaths('../.spada_libs/r4.5_cran/')
   } else if(getRversion() == '4.6.1'){
     .libPaths('../.spada_libs/r4.6_cran/')
+  } else if(getRversion() == '4.6.2'){
+    .libPaths('../.spada_libs/r4.62_cran/')
   } else{
     .libPaths('../.spada_libs/cran/')
   }
