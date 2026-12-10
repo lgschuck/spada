@@ -47,8 +47,8 @@ spada_ui <- function(conf){
           full_screen = T,
           card_body(
             class = 'big-card',
-            navset_card_pill(
-              id = 'navset_card_pill_data',
+            navset_card_underline(
+              id = 'navset_card_underline_data',
               nav_panel('Highlights', data_highlights_ui('pD_highlights')),
               nav_panel('Metadata', metadata_ui('pD_metadata')),
               nav_panel('Overview', data_overview_ui('pD_overview')),
@@ -70,7 +70,7 @@ spada_ui <- function(conf){
            card_body(
              class = 'big-card',
              layout_columns(
-               navset_card_pill(
+               navset_card_underline(
                  nav_panel(
                    'Calculate',
                    calculate_cols_ui('pE_calculate_cols')

@@ -22,7 +22,7 @@ lm_ui <- function(id) {
           btn_task(ns('btn_help_lm'), 'Help', icon('question'))
         )
       ),
-      navset_card_pill(
+      navset_card_underline(
         nav_panel(
           'Output',
           card(

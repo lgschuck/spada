@@ -277,7 +277,7 @@ spada_server <- function(datasets, conf, run_local = TRUE){
     observe({
       removeModal()
       nav_select('navbar', selected = 'Data', session = session)
-      nav_select('navset_card_pill_data', selected = 'Highlights', session = session)
+      nav_select('navset_card_underline_data', selected = 'Highlights', session = session)
     }) |> bindEvent(input$btn_cancel_exit)
 
     # cancel save session --------------------

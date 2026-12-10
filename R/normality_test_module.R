@@ -8,7 +8,7 @@ normality_test_ui <- function(id) {
     layout_sidebar(
       class = 'card-sidebar',
       sidebar = sidebar(uiOutput(ns('parameters'))),
-      navset_card_pill(
+      navset_card_underline(
         nav_panel(
           'Histogram',
           card(

@@ -40,17 +40,17 @@ navbar_df_info_server <- function(id, app_session) {
     # buttons --------
     observe({
       nav_select('navbar', selected = 'Data', session = app_session)
-      nav_select('navset_card_pill_data', selected = 'Overview', session = app_session)
+      nav_select('navset_card_underline_data', selected = 'Overview', session = app_session)
     }) |> bindEvent(input$df_btn_overview)
 
     observe({
       nav_select('navbar', selected = 'Data', session = app_session)
-      nav_select('navset_card_pill_data', selected = 'Metadata', session = app_session)
+      nav_select('navset_card_underline_data', selected = 'Metadata', session = app_session)
     }) |> bindEvent(input$df_btn_meta)
 
     observe({
       nav_select('navbar', selected = 'Data', session = app_session)
-      nav_select('navset_card_pill_data', selected = 'Data', session = app_session)
+      nav_select('navset_card_underline_data', selected = 'Data', session = app_session)
     }) |> bindEvent(input$df_btn_change)
 
     observe({
@@ -59,12 +59,12 @@ navbar_df_info_server <- function(id, app_session) {
 
     observe({
       nav_select('navbar', selected = 'Data', session = app_session)
-      nav_select('navset_card_pill_data', selected = 'Import', session = app_session)
+      nav_select('navset_card_underline_data', selected = 'Import', session = app_session)
     }) |> bindEvent(input$df_btn_import)
 
     observe({
       nav_select('navbar', selected = 'Data', session = app_session)
-      nav_select('navset_card_pill_data', selected = 'Export', session = app_session)
+      nav_select('navset_card_underline_data', selected = 'Export', session = app_session)
     }) |> bindEvent(input$df_btn_export)
 
     observe({

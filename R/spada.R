@@ -21,7 +21,7 @@
 #'             bs_theme card card_body card_footer card_header font_collection
 #'             input_switch input_task_button layout_column_wrap layout_columns
 #'             layout_sidebar navbar_options nav_item nav_menu nav_panel
-#'             nav_select nav_spacer navset_card_pill page_navbar popover
+#'             nav_select nav_spacer navset_card_underline page_navbar popover
 #'             sidebar tooltip update_switch value_box
 #'
 #' @importFrom collapse allNA ffirst flast fmean fmedian fmax fmin fmode fncol

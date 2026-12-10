@@ -18,8 +18,6 @@ plot_title_color <- '#02517d'
 
 spada_white <- '#FFFFFF'
 spada_black <- '#000000'
-spada_navpills_hover <- '#F0F0F0'
-spada_navpills_hover_dark <- '#5A5A5A'
 spada_blue5 <- '#0A6CA4'
 spada_blue6 <- '#0A74B8'
 spada_gray5 <- '#424242'
@@ -46,8 +44,6 @@ spada_bs_theme <- function(theme) {
       " $inputs_border_color:", inputs_border_color, ";",
       " $inputs_border_color2:", inputs_border_color2, ";",
       " $navbar_bg:", navbar_bg, ";",
-      " $spada_navpills_hover:", spada_navpills_hover, ";",
-      " $spada_navpills_hover_dark:", spada_navpills_hover_dark, ";",
       " $spada_white:", spada_white, ";",
       " $spada_blue5:", spada_blue5, ";",
       " $spada_blue6:", spada_blue6, ";",
@@ -187,12 +183,6 @@ spada_bs_theme <- function(theme) {
       .value-box-title { font-size: 1rem !important; }
 
       .value-box-value { font-size: 1.5rem !important; }
-
-      .nav-pills .nav-link {
-        font-size: 14px !important;
-        padding-top: 6px !important;
-        padding-bottom: 6px !important;
-      }
 
       .popover.preview-dt-popup {
         max-width: 120vw;
@@ -383,6 +373,51 @@ spada_bs_theme <- function(theme) {
       .spada-value-box .bslib-value-box .bg-danger {
         background: transparent !important;
       }
+
+
+
+
+
+
+     /* Card underline navigation */
+
+.nav.nav-underline {
+  --bs-nav-underline-border-width: 2px;
+  --bs-nav-underline-link-active-color: $main_color;
+
+  gap: 0.75rem;
+}
+
+.nav.nav-underline .nav-item {
+  margin: 0;
+}
+
+.nav.nav-underline .nav-link {
+  font-size: 0.9rem !important;
+  font-weight: 500 !important;
+  color: #64748B !important;
+  padding-top: 6px !important;
+  padding-bottom: 6px !important;
+  transition: color 180ms ease;
+}
+
+.nav.nav-underline .nav-link:hover {
+  color: $main_color !important;
+}
+
+.nav.nav-underline .nav-link.active {
+  color: $main_color !important;
+  font-weight: 600 !important;
+  border-bottom-width: 2px !important;
+  border-bottom-color: $main_color !important;
+}
+
+
+
+
+
+
+
     "
     )
   )
@@ -397,9 +432,6 @@ spada_bs_theme <- function(theme) {
       success = sucess,
       danger = danger,
       font_size_base = '1rem',
-      'nav-pills-border-radius' = '0.2rem',
-      'nav-pills-link-active-color' = main_color,
-      'nav-pills-link-active-bg' = sidebar_color,
       'border-radius-sm' = '0.2rem',
       'border-radius' = '0.2rem',
       'navbar-brand-font-size' = '1.5rem',
@@ -464,10 +496,6 @@ spada_bs_theme <- function(theme) {
             background-color: unset;
           }
 
-          .nav-pills .nav-link:hover {
-            background-color: $spada_navpills_hover !important;
-          }
-
           .shiny-input-text,
           .shiny-input-number,
           .selectize-input,
@@ -507,6 +535,34 @@ spada_bs_theme <- function(theme) {
             color: $spada_white !important;
           }
 
+          .nav.nav-underline {
+            --bs-nav-underline-border-width: 2px;
+            gap: 0.75rem;
+          }
+
+          .nav.nav-underline .nav-item {
+            margin: 0;
+          }
+
+          .nav.nav-underline .nav-link {
+            font-size: 0.9rem !important;
+            font-weight: 500 !important;
+            color: #64748B !important;
+            padding-top: 6px !important;
+            padding-bottom: 6px !important;
+            transition: color 180ms ease;
+          }
+
+          .nav.nav-underline .nav-link:hover,
+          .nav.nav-underline .nav-link.active {
+            color: $main_color !important;
+          }
+
+          .nav.nav-underline .nav-link.active {
+            font-weight: 600 !important;
+            border-bottom: 2px solid $main_color !important;
+          }
+
         "
         )
       )
@@ -543,9 +599,18 @@ spada_bs_theme <- function(theme) {
             border-radius: '0.2rem'
           }
 
-          .nav-pills .nav-link:hover {
-            background-color: $spada_navpills_hover_dark !important;
-            color: $spada_white !important;
+          .nav.nav-underline .nav-link {
+            color: #A1A1AA !important;
+          }
+
+          .nav.nav-underline .nav-link:hover,
+          .nav.nav-underline .nav-link.active {
+            color: #60B8E8 !important;
+          }
+
+          .nav.nav-underline .nav-link.active {
+            font-weight: 600 !important;
+            border-bottom: 2px solid #60B8E8 !important;
           }
 
         "

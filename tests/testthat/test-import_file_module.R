@@ -52,7 +52,6 @@ test_that('Test import qs2', {
   testServer(import_file_server, {
 
     tmp <- tempfile(fileext = ".qs2")
-    print(tmp)
     qs_save(iris, tmp)
 
     session$userData$dt_names <- reactive('mtcars')

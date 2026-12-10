@@ -15,7 +15,7 @@ cor_matrix_ui <- function(id) {
                        'Spearman' = 'spearman')),
         btn_task(ns('btn_cor_matrix'), 'Run', icon('gear'))
       ),
-      navset_card_pill(
+      navset_card_underline(
         nav_panel(
           'Correlation Matrix',
           card(

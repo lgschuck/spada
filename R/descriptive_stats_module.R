@@ -30,7 +30,7 @@ descriptive_stats_ui <- function(id) {
         numericInput(ns('table_digits'), 'Digits', 2, 0, 9, 1),
         btn_task(ns('btn_stats'), 'Generate Table', icon('gear'))
       ),
-      navset_card_pill(
+      navset_card_underline(
         nav_panel(
           'Stats',
           card(full_screen = T,

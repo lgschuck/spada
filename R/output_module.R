@@ -3,7 +3,7 @@
 output_ui <- function(id) {
   ns <- NS(id)
 
-  navset_card_pill(
+  navset_card_underline(
     nav_panel(
       'Output',
       card(

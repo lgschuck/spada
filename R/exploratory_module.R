@@ -9,7 +9,7 @@ exploratory_ui <- function(id) {
       class = 'big-card',
       layout_columns(
         col_widths = c(2, 7, 3),
-        navset_card_pill(
+        navset_card_underline(
           full_screen = T,
           nav_panel('Parameters',
                     selectInput(ns('sel_vars'),
@@ -30,7 +30,7 @@ exploratory_ui <- function(id) {
                     )
           )
         ),
-        navset_card_pill(
+        navset_card_underline(
           full_screen = T,
           nav_panel(
             'Distribution',
@@ -79,7 +79,7 @@ exploratory_ui <- function(id) {
           nav_panel(
             'Linear Model',
             full_screen = T,
-            navset_card_pill(
+            navset_card_underline(
               nav_panel(
                 'Parameters',
                 sliderInput(ns('sample_size'), 'Sample Size (%)', 0, 100, 100) |>
@@ -127,7 +127,7 @@ exploratory_ui <- function(id) {
             )
           ),
         ),
-        navset_card_pill(
+        navset_card_underline(
           nav_panel('Stats', full_screen = T, stats_table_ui(ns('pA_stats')))
         )
       )

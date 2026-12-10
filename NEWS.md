@@ -20,6 +20,8 @@ editor_options:
 
 1 - New **spada_value_box** function
 
+2 - Replace navset_card_pill for navset_card_underline
+
 ### Bug fixes
 
 1 - Test failure with haven 2.6.0: haven_meta attribute ([#85](https://github.com/lgschuck/spada/issues/85))
