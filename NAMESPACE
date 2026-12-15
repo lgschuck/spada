@@ -192,7 +192,6 @@ importFrom(qs2,
 importFrom(rlang,parse_expr)
 importFrom(shinyWidgets,
   colorPickr,
-  dropdownButton,
   radioGroupButtons,
   show_toast,
   statiCard,

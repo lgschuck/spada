@@ -63,7 +63,7 @@
 #'
 #' @importFrom rlang parse_expr
 #'
-#' @importFrom shinyWidgets colorPickr dropdownButton show_toast radioGroupButtons
+#' @importFrom shinyWidgets colorPickr show_toast radioGroupButtons
 #'             statiCard updateColorPickr updateRadioGroupButtons
 #'
 #' @importFrom stats cor cor.test dnorm dt formula IQR dnorm ks.test median lm

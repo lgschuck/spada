@@ -75,10 +75,10 @@ lm_ui <- function(id) {
           gt_output(ns('vif_gt')),
           card_footer(
             layout_columns(
-              col_widths = c(2, 2, 2),
+              col_widths = c(2, 2, 4),
               btn_task(ns('btn_vif'), 'Run VIF', icon('gear')),
-              insert_output_ui(ns('insert_lm_vif')),
-              btn_task(ns('btn_help_vif'), 'Help', icon('question'))
+              btn_task(ns('btn_help_vif'), 'Help', icon('question')),
+              uiOutput(ns('conditional_save_gt'))
             )
           )
         )
@@ -362,5 +362,19 @@ lm_server <- function(id) {
     observe({
       fun_help_modal('DescTools', 'VIF')
     }) |> bindEvent(input$btn_help_vif)
+
+    # save gt -----------------------------------------------------------------
+    output$conditional_save_gt <- renderUI({
+      req(vif_gt())
+      tagList(
+        layout_columns(
+          col_widths = c(6, 6),
+          insert_output_ui(ns('insert_lm_vif')),
+          save_gt_ui(ns('pA_lm_save_gt'))
+        )
+      )
+    })
+
+    save_gt_server('pA_lm_save_gt', vif_gt)
   })
 }

@@ -13,6 +13,15 @@
 1 - **Export and import parquet**: new .parquet format in explort and
 import file modules (new dependencie nanoparquet)
 
+2 - **Save Table** in VIF (linear model module) and Add to output is
+conditional (needs the table)
+
+##### Visuals
+
+1 - New **spada_value_box** function
+
+2 - Replace navset_card_pill for navset_card_underline
+
 #### Bug fixes
 
 1 - Test failure with haven 2.6.0: haven_meta attribute
@@ -26,6 +35,10 @@ CRAN release: 2026-10-26
 
 1 - Test failure with upcoming gt 1.4.0: length() of gt_tbl object
 changed ([\#83](https://github.com/lgschuck/spada/issues/83))
+
+2 - Save gt table: button Save Table do not make any action: replaced
+shinyWdigets::dropbownButton for bslib::popover
+([\#86](https://github.com/lgschuck/spada/issues/86))
 
 ## Spada 0.1.8
 

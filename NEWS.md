@@ -16,6 +16,8 @@ editor_options:
 
 1 - **Export and import parquet**: new .parquet format in explort and import file modules (new dependencie nanoparquet)
 
+2 - **Save Table** in VIF (linear model module) and Add to output is conditional (needs the table)
+
 #### Visuals 
 
 1 - New **spada_value_box** function
@@ -26,6 +28,9 @@ editor_options:
 
 1 - Test failure with haven 2.6.0: haven_meta attribute ([#85](https://github.com/lgschuck/spada/issues/85))
 
+2 - Save gt table: button Save Table do not make any action: replaced shinyWdigets::dropbownButton for bslib::popover
+ ([#86](https://github.com/lgschuck/spada/issues/86))
+ 
 # Spada 0.1.9
 
 ### Bug fixes
